@@ -1,0 +1,24 @@
+DATASET INFORMATION
+===================
+
+Dataset : Ookla Open Data - Sri Lanka, mobile, 2026 Q3
+Source  : https://registry.opendata.aws/speedtest-global-performance/
+License : TODO (Ookla open data is commonly distributed under CC BY-NC-SA 4.0 -
+          confirm the exact terms before publishing results)
+
+Files (NOT committed to git - see .gitignore):
+  1. sri_lanka_ookla_mobile_2026Q3.csv
+  2. ookla_mobile_tiles_2026Q3.zip
+
+Tile schema (typical):
+  quadkey, avg_d_kbps, avg_u_kbps, avg_lat_ms, tests, devices
+
+Notes:
+  - Date downloaded : TODO
+  - File sizes      : TODO
+  - Rows / tiles    : TODO
+  - Any cleaning applied: TODO
+
+HOW TO GET THE DATA:
+  Download the files from the source above and place them in this folder
+  (dataset/) before running anything in source_code/ or notebooks/.
